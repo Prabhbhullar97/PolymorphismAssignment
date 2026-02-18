@@ -1,0 +1,14 @@
+D:\HTml\PolymorphismAssignment\bin\Debug\net9.0\PolymorphismAssignment.exe
+D:\HTml\PolymorphismAssignment\bin\Debug\net9.0\PolymorphismAssignment.deps.json
+D:\HTml\PolymorphismAssignment\bin\Debug\net9.0\PolymorphismAssignment.runtimeconfig.json
+D:\HTml\PolymorphismAssignment\bin\Debug\net9.0\PolymorphismAssignment.dll
+D:\HTml\PolymorphismAssignment\bin\Debug\net9.0\PolymorphismAssignment.pdb
+D:\HTml\PolymorphismAssignment\obj\Debug\net9.0\PolymorphismAssignment.GeneratedMSBuildEditorConfig.editorconfig
+D:\HTml\PolymorphismAssignment\obj\Debug\net9.0\PolymorphismAssignment.AssemblyInfoInputs.cache
+D:\HTml\PolymorphismAssignment\obj\Debug\net9.0\PolymorphismAssignment.AssemblyInfo.cs
+D:\HTml\PolymorphismAssignment\obj\Debug\net9.0\PolymorphismAssignment.csproj.CoreCompileInputs.cache
+D:\HTml\PolymorphismAssignment\obj\Debug\net9.0\PolymorphismAssignment.dll
+D:\HTml\PolymorphismAssignment\obj\Debug\net9.0\refint\PolymorphismAssignment.dll
+D:\HTml\PolymorphismAssignment\obj\Debug\net9.0\PolymorphismAssignment.pdb
+D:\HTml\PolymorphismAssignment\obj\Debug\net9.0\PolymorphismAssignment.genruntimeconfig.cache
+D:\HTml\PolymorphismAssignment\obj\Debug\net9.0\ref\PolymorphismAssignment.dll
